@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  
+  body {
+    @apply bg-page text-text-primary font-sans antialiased overflow-x-hidden;
+  }
+  
+  /* Form input placeholders */
+  ::placeholder {
+    @apply text-text-muted;
+  }
+}
+
+@layer utilities {
+  .nav-active-glow {
+    background: linear-gradient(to right, rgba(0, 255, 136, 0.04), transparent);
+  }
+  
+  .glass-card {
+    @apply bg-card border border-elevated shadow-lg;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    @apply bg-elevated rounded-full;
+  }
+}
